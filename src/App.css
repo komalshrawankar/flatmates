@@ -7,14 +7,14 @@
   --pale-green: #f5e5e1;
   --cream: #f4eeeb;
   --orange: #e4a499;
-  width: min(1180px, calc(100% - 48px));
-  max-width: 100%;
+  width: 100%;
+  max-width: none;
   min-width: 0;
   min-height: 100vh;
-  margin: 0 auto;
+  margin: 0;
   color: var(--ink);
   background: #fffaf8;
-  box-shadow: 0 0 70px rgba(90, 50, 42, .1);
+  box-shadow: none;
 }
 
 .topbar {
@@ -555,11 +555,6 @@
 }
 
 @media (max-width: 760px) {
-  .page-shell {
-    width: calc(100% - 32px);
-    max-width: 560px;
-  }
-
   .topbar {
     height: 68px;
     padding: 0 2px;
@@ -594,7 +589,6 @@
   }
 
   .details-section {
-    margin: 0 -16px;
     padding: 54px 16px 60px;
   }
 
@@ -621,7 +615,6 @@
   }
 
   .contact-section {
-    margin: 0 -16px;
     padding: 48px 20px;
     align-items: flex-start;
     flex-direction: column;
